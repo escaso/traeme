@@ -1,0 +1,3 @@
+## THINGS THAT COME UP DURING PLANNING AND IMPLEMENTATION
+
+* I wish markdown had autocorrect.
